@@ -1,0 +1,146 @@
+{
+  "egfr_formula": {
+    "accuracy": 75.0,
+    "results": [
+      {
+        "age": 25,
+        "creatinine": 0.8,
+        "sex": "male",
+        "calculated_egfr": 124.16,
+        "expected_range": "120-125",
+        "status": "\u2713 PASS"
+      },
+      {
+        "age": 25,
+        "creatinine": 0.6,
+        "sex": "female",
+        "calculated_egfr": 127.09,
+        "expected_range": "115-125",
+        "status": "\u2717 FAIL"
+      },
+      {
+        "age": 50,
+        "creatinine": 1.0,
+        "sex": "male",
+        "calculated_egfr": 87.37,
+        "expected_range": "85-95",
+        "status": "\u2713 PASS"
+      },
+      {
+        "age": 50,
+        "creatinine": 0.8,
+        "sex": "female",
+        "calculated_egfr": 86.24,
+        "expected_range": "85-95",
+        "status": "\u2713 PASS"
+      },
+      {
+        "age": 70,
+        "creatinine": 1.2,
+        "sex": "male",
+        "calculated_egfr": 60.9,
+        "expected_range": "55-65",
+        "status": "\u2713 PASS"
+      },
+      {
+        "age": 70,
+        "creatinine": 1.0,
+        "sex": "female",
+        "calculated_egfr": 57.22,
+        "expected_range": "55-65",
+        "status": "\u2713 PASS"
+      },
+      {
+        "age": 60,
+        "creatinine": 2.5,
+        "sex": "male",
+        "calculated_egfr": 26.9,
+        "expected_range": "28-32",
+        "status": "\u2717 FAIL"
+      },
+      {
+        "age": 60,
+        "creatinine": 5.0,
+        "sex": "male",
+        "calculated_egfr": 11.64,
+        "expected_range": "10-14",
+        "status": "\u2713 PASS"
+      }
+    ]
+  },
+  "ckd_staging": {
+    "accuracy": 87.5,
+    "results": [
+      {
+        "egfr": 95,
+        "albumin": 1,
+        "expected_stage": "Stage 1",
+        "calculated_stage": "Stage 1",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 75,
+        "albumin": 2,
+        "expected_stage": "Stage 2",
+        "calculated_stage": "Stage 2",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 50,
+        "albumin": 0,
+        "expected_stage": "Stage 3a",
+        "calculated_stage": "Stage 3a",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 35,
+        "albumin": 0,
+        "expected_stage": "Stage 3b",
+        "calculated_stage": "Stage 3b",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 20,
+        "albumin": 0,
+        "expected_stage": "Stage 4",
+        "calculated_stage": "Stage 4",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 10,
+        "albumin": 0,
+        "expected_stage": "Stage 5",
+        "calculated_stage": "Stage 5",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 5,
+        "albumin": 0,
+        "expected_stage": "Stage 5",
+        "calculated_stage": "Stage 5",
+        "status": "\u2713 PASS"
+      },
+      {
+        "egfr": 100,
+        "albumin": 0,
+        "expected_stage": "Stage 1",
+        "calculated_stage": "Stage 5",
+        "status": "\u2717 FAIL"
+      }
+    ]
+  },
+  "clinical_validation": {
+    "ckd_accuracy": 90.0,
+    "staging_accuracy": 37.5,
+    "results": [
+      {
+        "case_id": "TC001",
+        "description": "Healthy 25-year-old male",
+        "source": "Mayo Clinic normal ranges",
+        "predicted_ckd": 0,
+        "expected_ckd": 0,
+        "probability": 0.002,
+        "egfr": 118.29,
+        "predicted_stage": null,
+        "expected_stage": null,
+        "ckd_correct": 
